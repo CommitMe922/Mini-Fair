@@ -13,13 +13,7 @@ use MiniFAIR\Keys;
 use MiniFAIR\PLC\DID;
 use WP_Post;
 
-const ACTION_CREATE = 'create';
-const ACTION_KEY_ADD = 'key_add';
-const ACTION_KEY_REVOKE = 'key_revoke';
-const ACTION_RESIGN = 'resign';
-const ACTION_SYNC = 'sync';
-const NONCE_PREFIX = 'minifair_';
-const PAGE_SLUG = 'minifair';
+
 
 /**
  * Bootstrap
